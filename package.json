@@ -1,0 +1,39 @@
+{
+  "name": "todolistbackend",
+  "version": "1.0.0",
+  "description": "todo list app fullstack 21",
+  "main": "app.js",
+  "scripts": {
+    "star": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "node test/test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jasbleidy015/Todolist.git"
+  },
+  "keywords": [
+    "nodejs",
+    "postgres",
+    "prisma",
+    "app",
+    "capas",
+    "jwt"
+  ],
+  "author": "jasbleidy vallejo",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/jasbleidy015/Todolist/issues"
+  },
+  "homepage": "https://github.com/jasbleidy015/Todolist#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "prisma": "^7.1.0"
+  }
+}
